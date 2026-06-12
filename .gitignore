@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.Python
+env/
+venv/
+.venv/
+
+# Model files (too large for GitHub, use Git LFS or download separately)
+*.pth
+*.h5
+*.pkl
+*.ckpt
+*.pb
+*.onnx
+
+# Training outputs
+training_plots.png
+confusion_matrix.png
+training_history.csv
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Pytorch
+*.pt
+
+# TensorFlow
+saved_model/
+
+# GitHub CLI (not part of project)
+gh_*/
+
+# Data directories (managed outside git)
+train/
+text/
+中草药datas/
